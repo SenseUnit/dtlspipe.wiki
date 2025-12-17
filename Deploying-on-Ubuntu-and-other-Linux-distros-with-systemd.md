@@ -2,7 +2,13 @@
 
 ### 1. Install the binary
 
-Put compiled dtlspipe binary to `/usr/local/bin/dtlspipe` and make it executable: `chmod +x /usr/local/bin/dtlspipe`.
+Install binary and make it executable with following command:
+
+```sh
+curl -Lo /usr/local/bin/dtlspipe \
+	'https://github.com/SenseUnit/dtlspipe/releases/latest/download/dtlspipe.linux-amd64' \
+	&& chmod +x /usr/local/bin/dtlspipe
+```
 
 ### 2. Create systemd unit
 
